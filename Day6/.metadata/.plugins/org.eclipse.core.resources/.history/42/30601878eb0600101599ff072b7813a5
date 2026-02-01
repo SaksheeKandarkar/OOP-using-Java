@@ -1,0 +1,12 @@
+
+public class MathDemo {
+
+	public static void main(String[] args) {
+		System.out.println(Math.abs(-12));
+		System.out.println(Math.abs(15));
+		System.out.println(Math.min(12,5));
+		System.out.println(Math.max(13,3));
+
+	}
+
+}

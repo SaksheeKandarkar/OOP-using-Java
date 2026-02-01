@@ -1,0 +1,2 @@
+Rt click on Java Project-> Build path-> Configure Build Path -> In Libarary tab->Click on Classpath-> Add External Jars ->
+Select Mysql Connector ->Apply->Apply and Close
